@@ -1,0 +1,71 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\WorkSpace (Dev)\\C#\\QuanLyDiemHocPhanCaNhan\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{E494A650-D4AE-49D2-958F-37E49DCD80D5}|QuanLyDiemHocPhanCaNhan.csproj|d:\\workspace (dev)\\c#\\quanlydiemhocphancanhan\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E494A650-D4AE-49D2-958F-37E49DCD80D5}|QuanLyDiemHocPhanCaNhan.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E494A650-D4AE-49D2-958F-37E49DCD80D5}|QuanLyDiemHocPhanCaNhan.csproj|d:\\workspace (dev)\\c#\\quanlydiemhocphancanhan\\sinhvien.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E494A650-D4AE-49D2-958F-37E49DCD80D5}|QuanLyDiemHocPhanCaNhan.csproj|solutionrelative:sinhvien.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E494A650-D4AE-49D2-958F-37E49DCD80D5}|QuanLyDiemHocPhanCaNhan.csproj|d:\\workspace (dev)\\c#\\quanlydiemhocphancanhan\\hocphan.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E494A650-D4AE-49D2-958F-37E49DCD80D5}|QuanLyDiemHocPhanCaNhan.csproj|solutionrelative:hocphan.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "HocPhan.cs",
+              "DocumentMoniker": "D:\\WorkSpace (Dev)\\C#\\QuanLyDiemHocPhanCaNhan\\HocPhan.cs",
+              "RelativeDocumentMoniker": "HocPhan.cs",
+              "ToolTip": "D:\\WorkSpace (Dev)\\C#\\QuanLyDiemHocPhanCaNhan\\HocPhan.cs",
+              "RelativeToolTip": "HocPhan.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAADgAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-24T17:48:06.381Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "SinhVien.cs",
+              "DocumentMoniker": "D:\\WorkSpace (Dev)\\C#\\QuanLyDiemHocPhanCaNhan\\SinhVien.cs",
+              "RelativeDocumentMoniker": "SinhVien.cs",
+              "ToolTip": "D:\\WorkSpace (Dev)\\C#\\QuanLyDiemHocPhanCaNhan\\SinhVien.cs",
+              "RelativeToolTip": "SinhVien.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-24T17:47:36.893Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\WorkSpace (Dev)\\C#\\QuanLyDiemHocPhanCaNhan\\Program.cs",
+              "RelativeDocumentMoniker": "Program.cs",
+              "ToolTip": "D:\\WorkSpace (Dev)\\C#\\QuanLyDiemHocPhanCaNhan\\Program.cs",
+              "RelativeToolTip": "Program.cs",
+              "ViewState": "AgIAABMAAAAAAAAAAAAAAEMAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-24T16:50:41.79Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
